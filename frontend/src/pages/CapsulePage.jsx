@@ -5,7 +5,7 @@ import confetti from 'canvas-confetti';
 import { Lock, Unlock, Send, Share2, Sparkles, PlusCircle, Gift, X, ArrowRight, CheckCircle2, Volume2, VolumeX, ImagePlus } from 'lucide-react';
 import { playSparkleSound, toggleFestiveMusic } from '../utils/sound';
 
-const API_URL = '/api';
+const API_URL = 'https://newyear-gift-shelf-api.onrender.com/api';
 
 const GIFT_COLORS = {
   purple: { name: 'Violet', box: 'from-purple-600 via-violet-600 to-indigo-800 border-amber-300', lid: 'from-purple-500 to-indigo-700 border-amber-300', ribbon: 'bg-amber-400' },

@@ -4,7 +4,7 @@ import axios from 'axios';
 import confetti from 'canvas-confetti';
 import { Sparkles, Gift, Lock, PartyPopper } from 'lucide-react';
 
-const API_URL = '/api';
+const API_URL = 'https://newyear-gift-shelf-api.onrender.com/api';
 
 export default function Home() {
   const navigate = useNavigate();
